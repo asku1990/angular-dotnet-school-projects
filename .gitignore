@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Angular environment overrides
+.env
+.env.*
+!.env.example
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local secrets and databases
+appsettings.Local.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor settings — optional
+.vscode/
+.zed/
